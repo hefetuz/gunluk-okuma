@@ -1,5 +1,5 @@
-const CACHE = 'gather-shell-56ffbb5ddaf7-bible-notifications-1';
-const SHELL = ['./notifications.js', './notifications.css', './', './index.html', './ui-dist/r-56ffbb5ddaf7/gather.js', './ui-dist/r-56ffbb5ddaf7/gather.css', './icon.svg', './manifest.webmanifest', './fonts/geist-serif.woff2', './fonts/geist-sans.woff2', './fonts/geist-mono.woff2', './ui-dist/gather.webp'];
+const CACHE = 'gather-shell-cbc5a228a640-bible-notifications-1';
+const SHELL = ['./notifications.js', './notifications.css', './', './index.html', './ui-dist/r-cbc5a228a640/gather.js', './ui-dist/r-cbc5a228a640/gather.css', './icon.svg', './manifest.webmanifest', './fonts/geist-serif.woff2', './fonts/geist-sans.woff2', './fonts/geist-mono.woff2', './ui-dist/gather.webp'];
 const assets = new Set(SHELL.map((path) => new URL(path, self.registration.scope).href));
 
 self.addEventListener('push', event => {
